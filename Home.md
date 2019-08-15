@@ -27,7 +27,7 @@ Create for every single graphical representation of your dashboard a row in the 
 6. Add link (e.g.: `/desk#List/Sales Order/List`)
 7. Add a SQL query (e.g.: `SELECT COUNT(name) FROM tabSales Order WHERE docstatus = 1 AND YEAR(transaction_date) = YEAR(CURDATE())`)
 
-![Panel](https://github.com/joelios/libradash/public/panel.PNG)
+![Panel](https://github.com/joelios/libraDash/blob/master/libradash/public/panel.PNG)
 ### Create Line Charts
 ### Create Pie Charts
 ### Create Bar Charts
