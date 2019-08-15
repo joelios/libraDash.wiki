@@ -29,8 +29,14 @@ Create for every single graphical representation of your dashboard a row in the 
 
 ![Panel](https://github.com/joelios/libraDash/blob/master/libradash/public/panel.PNG)
 ### Create Line Charts
+tbd
 ### Create Pie Charts
+tbd
 ### Create Bar Charts
+tbd
 ### Layout preview
+tbd
 ## Preview
+tbd
 ### Default
+tbd
